@@ -1,0 +1,8 @@
+{
+  "appId": "com.gridlockxo.app",
+  "appName": "Gridlock XO",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
