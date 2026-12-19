@@ -16,7 +16,7 @@
     {
       "binding": "DB",
       "database_name": "gridlock-xo",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "74f206d1-4b00-47bb-a8dc-940f182c6ded",
       "migrations_dir": "migrations"
     }
   ],
