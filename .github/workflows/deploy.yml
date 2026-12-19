@@ -14,6 +14,7 @@ jobs:
         with:
           node-version: 24
       - run: npm ci
+      - run: npm run build
       - run: npx wrangler d1 migrations apply --remote || true
       - run: npx wrangler deploy
         env:
